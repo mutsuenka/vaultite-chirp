@@ -1,0 +1,43 @@
+{
+  "id": "chirp",
+  "name": "Chirp",
+  "version": "1.0.0",
+  "author": "mutsuenka",
+  "repo": "mutsuenka/vaultite-chirp",
+  "description": "Short thoughts on a timeline, like a personal social media. Each chirp is a timed line in that day's daily note.",
+  "icon": "bird",
+  "tint": "blue",
+  "category": "writing",
+  "repo": "mutsuenka/vaultite-chirp",
+  "requires": ["daily-notes"],
+  "disclosures": {},
+  "forAgents": "A short thought the user wants to post or jot down: `chirp.add` (into the daily note). Their chirps: `chirp.list`.",
+  "blocks": {
+    "timeline": {
+      "description": "chirps on a timeline, newest first, pinned ones on top",
+      "options": {
+        "limit": {
+          "type": "number",
+          "default": 20,
+          "min": 1,
+          "max": 200,
+          "description": "how many chirps to show"
+        },
+        "tag": { "type": "string", "description": "only chirps with this tag" },
+        "compose": {
+          "type": "boolean",
+          "default": true,
+          "description": "show a box to write a new chirp above the timeline"
+        }
+      }
+    }
+  },
+  "settings": {
+    "heading": {
+      "type": "string",
+      "default": "Chirps",
+      "label": "Heading",
+      "description": "the heading in each daily note that chirps go under"
+    }
+  }
+}
