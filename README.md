@@ -2,11 +2,9 @@
 
 Short thoughts on a timeline, like a personal social media, for [Vaultite](https://github.com/Vaultite/vaultite).
 
-![](image.bmp)
+![Chirp timeline](screenshot.png)
 
 Each chirp is a timed line in that day's daily note, so your thoughts stay plain Markdown next to the rest of your day.
-
-<!-- Screenshot: add one here, e.g. ![Chirp timeline](screenshot.png) -->
 
 ## Features
 
@@ -33,8 +31,8 @@ Chirps go under a heading in that day's daily note, one timed list item each, in
 
 - 09:12 Coffee first, then the roof estimate
 - 14:32 Idea: try the feed with virtual scroll #dev
-    a second line of the same chirp, indented two spaces
-    ![[Pasted image 20261204.png]]
+  a second line of the same chirp, indented two spaces
+  ![[Pasted image 20261204.png]]
 - 21:10 Still the best diary timeline #pinned
 ```
 
