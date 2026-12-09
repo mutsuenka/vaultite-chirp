@@ -8,7 +8,6 @@
   "icon": "bird",
   "tint": "blue",
   "category": "writing",
-  "repo": "mutsuenka/vaultite-chirp",
   "requires": ["daily-notes"],
   "disclosures": {},
   "forAgents": "A short thought the user wants to post or jot down: `chirp.add` (into the daily note). Their chirps: `chirp.list`.",
